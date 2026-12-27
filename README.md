@@ -62,3 +62,4 @@ Set up server groups and named connection profiles on day one, before the first 
 Pgadmin 4 Portable 8 is an independent Windows packaging of the Pgadmin 4 administration tool. PostgreSQL and Pgadmin are trademarks of their respective owners. This page is not affiliated with or endorsed by the Pgadmin project or the PostgreSQL Global Development Group.
 
 <!-- m:e26e4d25b2 -->
+
